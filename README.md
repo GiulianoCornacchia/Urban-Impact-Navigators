@@ -1,6 +1,16 @@
 <div align="center">
-  <h1>The traffic concentration effects of urban navigation services</h1> 
-  <img src="images/img_intro.webp" width="700">
+  <h1>The traffic concentration effects of urban navigation services</h1>
+
+  <p>
+    <strong>Published in <i>Nature Communications</i> (2026)</strong>
+  </p>
+
+  <p>
+    <a href="https://doi.org/10.1038/s41467-026-75254-8"><img src="https://img.shields.io/badge/Paper-Nature_Communications-005f73" alt="Paper"></a>
+    <a href="https://doi.org/10.5281/zenodo.20001710"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.20001710.svg" alt="Zenodo DOI"></a>
+  </p>
+
+  <img src="images/img_intro.webp" width="700" alt="Traffic concentration effects of urban navigation services">
 </div>
 
 ### Authors:
@@ -47,6 +57,7 @@ This project uses the following versions:
 # Table of Contents
 
  - [Abstract](#abstract)
+ - [How to Cite](#citation)
  - [Repository Structure](#repo-structure)
  - [Code Descriptions](#notebook)
  - [Precomputed Results](#results)
@@ -57,6 +68,36 @@ This project uses the following versions:
 ## Abstract
 
 The collective impact of navigation services remains unclear: while often beneficial to individual drivers, they can unintentionally reshape urban traffic patterns. We simulate their impact in Florence, Milan, and Rome (Italy), integrating GPS data, road networks, and route recommendations from leading providers. We identify a concentration effect: as adoption increases, route diversity declines, and traffic and emissions converge onto fewer roads. At full adoption, route diversity decreases by up to 14% compared to a baseline where recommendations are ignored. Moreover, navigation services reduce CO<sub>2</sub> emissions at low adoption levels, but these benefits diminish, disappear, or even reverse beyond a city- and service-specific threshold. We replicate our experiments in an abstract setting, obtaining results consistent with those observed in real-world cities.
+
+<a id='citation' name='citation'></a>
+## How to Cite
+
+If you use the code, data, or simulation results provided in this
+repository, please cite our paper:
+
+> Cornacchia, G., Nanni, M., Pedreschi, D. & Pappalardo, L.
+> The traffic concentration effects of urban navigation services.
+> *Nature Communications* **17**, 8548 (2026).
+> https://doi.org/10.1038/s41467-026-75254-8
+
+### BibTeX
+
+```bibtex
+@article{cornacchia2026traffic,
+  title   = {The traffic concentration effects of urban navigation services},
+  author  = {Cornacchia, Giuliano and Nanni, Mirco and
+             Pedreschi, Dino and Pappalardo, Luca},
+  journal = {Nature Communications},
+  volume  = {17},
+  pages   = {8548},
+  year    = {2026},
+  doi     = {10.1038/s41467-026-75254-8},
+  url     = {https://doi.org/10.1038/s41467-026-75254-8}
+}
+```
+
+The version of the code associated with the publication is
+permanently archived on [Zenodo](https://doi.org/10.5281/zenodo.20001710).
 
 
 <a id="repo-structure" name="repo-structure"></a>

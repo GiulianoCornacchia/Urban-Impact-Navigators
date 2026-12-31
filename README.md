@@ -31,8 +31,11 @@ Affiliations:<br>
 
 ____
 
+This repository contains the code, processed road networks, and precomputed simulation results accompanying our paper [The traffic concentration effects of urban navigation services](https://doi.org/10.1038/s41467-026-75254-8), published in *Nature Communications* (2026).
 
-The proliferation of human-AI ecosystems, such as navigation services, raises concerns about their large-scale social and environmental impacts. Our study employs a simulation framework to assess how navigation services influence road network usage and CO<sub>2</sub> emissions in urban environments. This repository provides the necessary Python code and tools to reproduce our analysis using the SUMO mobility simulator, offering insights into the collective impact of navigation services at varying adoption rates. To use the code and replicate the analysis, follow the instructions provided in this README file.
+It provides a SUMO-based simulation framework to investigate how navigation service adoption affects route diversity, traffic distribution, and CO<sub>2</sub> emissions in urban road networks.
+
+The precomputed results for Florence, Milan, and Rome can be explored directly without running the simulation pipeline. To use the code and reproduce our analyses, follow the instructions below.
 
 ## Built with
 
